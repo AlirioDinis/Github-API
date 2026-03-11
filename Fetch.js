@@ -18,6 +18,7 @@ fetch(`https://api.github.com/users/${UserName}`)
     }
     return response.json();
   })
+  //O 'data.login' é um parametro de requisição.
   .then(data => {
     console.log("O nome do Usuário é :",data.login);
   })
